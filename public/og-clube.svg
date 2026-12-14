@@ -1,0 +1,29 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <style>
+      .title { font: 600 72px Georgia, 'Times New Roman', serif; fill: #f4f8fb; }
+      .sub { font: 400 28px Arial, Helvetica, sans-serif; fill: #b8ccdc; }
+      .label { font: 700 16px Arial, Helvetica, sans-serif; fill: #8fc8f0; letter-spacing: 4px; }
+      .brand { font: 600 44px Georgia, 'Times New Roman', serif; fill: #ffffff; }
+      .club { font: 700 14px Arial, Helvetica, sans-serif; fill: #9ab3c6; letter-spacing: 6px; }
+    </style>
+  </defs>
+  <rect width="1200" height="630" fill="#082d4d"/>
+  <rect x="72" y="72" width="1056" height="486" fill="none" stroke="rgba(255,255,255,0.12)"/>
+  <text class="label" x="120" y="150">PEOPLESYNC</text>
+  <text class="title" x="120" y="250">Clube PeopleSync</text>
+  <text class="sub" x="120" y="315">Conhecimento que transforma a gestão de pessoas.</text>
+  <text class="sub" x="120" y="355">Conteúdos, ferramentas e relacionamento para RH e liderança.</text>
+  <g transform="translate(120,430)">
+    <rect x="0" y="0" width="64" height="64" rx="2" fill="#0b3d66" stroke="rgba(255,255,255,0.18)"/>
+    <path d="M32 10 L52 21 L52 43 L32 54 L12 43 L12 21 Z" fill="none" stroke="#7fc0ea" stroke-width="2"/>
+    <circle cx="32" cy="32" r="4" fill="#7fc0ea"/>
+    <text class="brand" x="84" y="38">PeopleSync</text>
+    <text class="club" x="86" y="60">CLUBE</text>
+  </g>
+  <circle cx="980" cy="315" r="210" fill="none" stroke="rgba(127,192,234,0.18)" stroke-width="1.5"/>
+  <circle cx="980" cy="315" r="150" fill="none" stroke="rgba(127,192,234,0.14)" stroke-width="1.5"/>
+  <circle cx="980" cy="315" r="90" fill="none" stroke="rgba(127,192,234,0.18)" stroke-width="1.5"/>
+  <path d="M980 165 L1100 240 L1100 390 L980 465 L860 390 L860 240 Z" fill="none" stroke="rgba(127,192,234,0.28)" stroke-width="2"/>
+  <circle cx="980" cy="315" r="8" fill="#7fc0ea"/>
+</svg>

@@ -1,0 +1,20 @@
+﻿Categoria,Pergunta,Tipo de resposta,Opcoes/Observacao
+Identificacao,Area/Departamento,Texto,Opcional para preservar anonimato
+Identificacao,Tempo de empresa,Multipla escolha,Menos de 6 meses;6-12 meses;1-3 anos;Mais de 3 anos
+Lideranca,Minha lideranca comunica expectativas com clareza.,Escala 1-5,1 Discordo totalmente - 5 Concordo totalmente
+Lideranca,Recebo feedbacks que me ajudam a evoluir.,Escala 1-5,1-5
+Lideranca,Sinto que posso contar com minha lideranca quando preciso.,Escala 1-5,1-5
+Comunicacao,As informacoes importantes chegam ate mim com clareza.,Escala 1-5,1-5
+Comunicacao,Sei onde buscar informacoes e orientacoes sobre meu trabalho.,Escala 1-5,1-5
+Comunicacao,Sinto abertura para expressar opinioes e ideias.,Escala 1-5,1-5
+Ambiente de trabalho,Tenho condicoes adequadas para realizar meu trabalho.,Escala 1-5,1-5
+Ambiente de trabalho,O ambiente e respeitoso e colaborativo.,Escala 1-5,1-5
+Ambiente de trabalho,Consigo equilibrar vida pessoal e trabalho.,Escala 1-5,1-5
+Desenvolvimento,Vejo oportunidades de aprendizado e crescimento.,Escala 1-5,1-5
+Desenvolvimento,Tenho clareza sobre meu plano de desenvolvimento.,Escala 1-5,1-5
+Reconhecimento,Sinto que meu trabalho e reconhecido.,Escala 1-5,1-5
+Reconhecimento,Sei como meu trabalho contribui para os resultados da empresa.,Escala 1-5,1-5
+Engajamento,Eu recomendaria esta empresa como um bom lugar para trabalhar.,Escala 0-10,eNPS
+Aberta,O que a empresa deveria continuar fazendo?,Texto livre,
+Aberta,O que poderia melhorar na sua experiencia de trabalho?,Texto livre,
+Aberta,Que sugestao voce daria para a lideranca/RH?,Texto livre,

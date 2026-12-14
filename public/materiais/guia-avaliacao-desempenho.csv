@@ -1,0 +1,29 @@
+﻿Secao,Campo,Orientacao/Exemplo
+Dados do colaborador,Nome,
+Dados do colaborador,Cargo,
+Dados do colaborador,Area/Departamento,
+Dados do colaborador,Lideranca,
+Dados do colaborador,Periodo avaliado,
+Criterios,Entrega de resultados,Descreva metas entregas e qualidade. Nota (1-5):
+Criterios,Trabalho em equipe,Descreva colaboracao comunicacao e apoio ao time. Nota (1-5):
+Criterios,Iniciativa e resolucao de problemas,Descreva autonomia e capacidade de resolver problemas. Nota (1-5):
+Criterios,Comunicacao,Descreva clareza objetividade e escuta. Nota (1-5):
+Criterios,Cumprimento de prazos,Descreva organizacao e pontualidade nas entregas. Nota (1-5):
+Criterios,Adesao a valores e cultura,Descreva comportamentos alinhados aos valores da empresa. Nota (1-5):
+Escala,1,Desempenho muito abaixo do esperado
+Escala,2,Desempenho abaixo do esperado
+Escala,3,Desempenho atende ao esperado
+Escala,4,Desempenho acima do esperado
+Escala,5,Desempenho excepcional
+Roteiro de conversa,Abertura,Contextualize o objetivo da conversa e crie um ambiente seguro.
+Roteiro de conversa,Autoavaliacao,Como voce avalia seu desempenho neste periodo?
+Roteiro de conversa,Reconhecimentos,Quais entregas e comportamentos merecem destaque?
+Roteiro de conversa,Pontos de melhoria,Quais pontos podem evoluir e como a empresa pode apoiar?
+Roteiro de conversa,Expectativas,Alinhe prioridades e expectativas para o proximo ciclo.
+Roteiro de conversa,Plano de acao,Defina acoes responsaveis e prazos.
+Plano de acao,Acao 1,,Responsavel:,Prazo:
+Plano de acao,Acao 2,,Responsavel:,Prazo:
+Plano de acao,Acao 3,,Responsavel:,Prazo:
+Assinaturas,Colaborador,
+Assinaturas,Lideranca,
+Assinaturas,RH/Data,
